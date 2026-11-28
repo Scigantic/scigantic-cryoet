@@ -13,6 +13,10 @@
 
 Search the [CZ CryoET Data Portal](https://cryoetdataportal.czscience.com/) from Python.
 
+Browse more open scientific datasets in the [Scigantic catalog](https://scigantic.com).
+
+## Quickstart
+
 ```python
 import scigantic_cryoet as cryoet
 
@@ -59,7 +63,12 @@ cat.gallery(cat.search("spike"))         # HTML gallery, portal thumbnails
 
 ```python
 cat = cryoet.CryoetCatalog(url="/path/to/cryoet-catalog.json")
-# or: export SCIGANTIC_CRYOET_CATALOG=/path/to/cryoet-catalog.json
+```
+
+Or set the path in the environment:
+
+```console
+$ export SCIGANTIC_CRYOET_CATALOG=/path/to/cryoet-catalog.json
 ```
 
 ## Cross-referencing EMDB and EMPIAR
