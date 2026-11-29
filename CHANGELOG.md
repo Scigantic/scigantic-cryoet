@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.4
+
+Metadata and docs only, no code change.
+
+- Add a Documentation URL to the package metadata.
+- Add CITATION.cff.
+- README: add a Quickstart heading and a link to the Scigantic catalog.
+- CI: least-privilege token permissions.
+
 ## 0.1.3
 
 The catalog is published. `CATALOG_URL` now points at
